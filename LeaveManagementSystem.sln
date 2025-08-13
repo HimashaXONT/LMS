@@ -1,0 +1,57 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{83E8F86D-F2E3-4681-950C-121F4C7F8AE4}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Core", "Core", "{943A9CC3-9098-4950-AC3D-348827D2520D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LeaveManagement.Domain", "src\Core\LeaveManagement.Domain\LeaveManagement.Domain.csproj", "{68F39948-136D-482F-A586-859D5C7DDBD7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LeaveManagement.Application", "src\Core\LeaveManagement.Application\LeaveManagement.Application.csproj", "{EF5206CF-6D53-4F7A-8F4D-2AB38ACC57E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrastructure", "Infrastructure", "{D8792464-A6E2-4A72-BEA6-F71E6E1E22E4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LeaveManagement.Infrastructure", "src\Infrastructure\LeaveManagement.Infrastructure\LeaveManagement.Infrastructure.csproj", "{5C5F48A8-1629-4464-B452-70B9EC44B769}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Presentation", "Presentation", "{B05099D9-B7E5-4021-A44A-C17689FEF7B9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LeaveManagement.API", "src\Presentation\LeaveManagement.API\LeaveManagement.API.csproj", "{AB6FF626-5D26-4B20-BC6F-D17642897272}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{68F39948-136D-482F-A586-859D5C7DDBD7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{68F39948-136D-482F-A586-859D5C7DDBD7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{68F39948-136D-482F-A586-859D5C7DDBD7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{68F39948-136D-482F-A586-859D5C7DDBD7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EF5206CF-6D53-4F7A-8F4D-2AB38ACC57E8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EF5206CF-6D53-4F7A-8F4D-2AB38ACC57E8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EF5206CF-6D53-4F7A-8F4D-2AB38ACC57E8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EF5206CF-6D53-4F7A-8F4D-2AB38ACC57E8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5C5F48A8-1629-4464-B452-70B9EC44B769}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5C5F48A8-1629-4464-B452-70B9EC44B769}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5C5F48A8-1629-4464-B452-70B9EC44B769}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5C5F48A8-1629-4464-B452-70B9EC44B769}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AB6FF626-5D26-4B20-BC6F-D17642897272}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AB6FF626-5D26-4B20-BC6F-D17642897272}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AB6FF626-5D26-4B20-BC6F-D17642897272}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AB6FF626-5D26-4B20-BC6F-D17642897272}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{943A9CC3-9098-4950-AC3D-348827D2520D} = {83E8F86D-F2E3-4681-950C-121F4C7F8AE4}
+		{68F39948-136D-482F-A586-859D5C7DDBD7} = {943A9CC3-9098-4950-AC3D-348827D2520D}
+		{EF5206CF-6D53-4F7A-8F4D-2AB38ACC57E8} = {943A9CC3-9098-4950-AC3D-348827D2520D}
+		{D8792464-A6E2-4A72-BEA6-F71E6E1E22E4} = {83E8F86D-F2E3-4681-950C-121F4C7F8AE4}
+		{5C5F48A8-1629-4464-B452-70B9EC44B769} = {D8792464-A6E2-4A72-BEA6-F71E6E1E22E4}
+		{B05099D9-B7E5-4021-A44A-C17689FEF7B9} = {83E8F86D-F2E3-4681-950C-121F4C7F8AE4}
+		{AB6FF626-5D26-4B20-BC6F-D17642897272} = {B05099D9-B7E5-4021-A44A-C17689FEF7B9}
+	EndGlobalSection
+EndGlobal
